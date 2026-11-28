@@ -59,11 +59,8 @@
 				"type" : "NON_LIVING"
 			},
 		"acidBreath" :
-			{
-				"type" : "ACID_BREATH",
-				"val" : 10,
-				"addInfo" : 30
-			},
+			{"type": "SPELL_AFTER_ATTACK", "val": 30, "subtype": "acidBreathDamage"},
+"acidBreathV18" : {"type": "SPECIFIC_SPELL_POWER", "val": 10, "subtype": "acidBreathDamage"},
 			"reduceDefence" :
 			{
 				"type" : "SPELL_AFTER_ATTACK",

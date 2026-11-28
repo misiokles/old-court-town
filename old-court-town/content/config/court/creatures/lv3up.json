@@ -61,10 +61,7 @@
 				"val": 5
 			},
 			"fireShield" :
-			{
-				"type" : "FIRE_SHIELD",
-				"val" : 15
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "val": 15, "subtype": "fireShield", "addInfo": {}}
 		}	
 	}
 }

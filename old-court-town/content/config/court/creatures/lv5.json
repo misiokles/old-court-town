@@ -54,14 +54,14 @@
 		"abilities" : {
 			"fearless" : {
 				"type" : "FEARFUL",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"val" : 0,
 				"description" : "{Fearless}\nImmune to Fear ability",
 				"icon" : "courtyard/icons/bonuses/e_fearl.png"
 			},
 			"damageReduction2" : {
 			"type" : "GENERAL_DAMAGE_REDUCTION",
-			"subtype" : 1,
+			"subtype" : "damageTypeRanged",
 			"val" : 25
 			}
 		}

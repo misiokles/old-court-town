@@ -282,14 +282,14 @@
 						{
 							"type" : "FLYING_MOVEMENT",
 							"val" : 0,
-							"valueType" : "INDEPENDENT_MIN",
-							"propagator" : "PLAYER_PROPAGATOR"
+							"valueType" : "AT_MOST",
+							"propagator" : "PLAYER"
 						},
 						{
 							"type" : "PRIMARY_SKILL",
 							"subtype" : "primarySkill.spellpower",
 							"val" : 10,
-							"propagator" : "PLAYER_PROPAGATOR"
+							"propagator" : "PLAYER"
 						}
 					],
 					"mode" : "grail"

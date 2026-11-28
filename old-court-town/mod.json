@@ -1,10 +1,19 @@
 
 {
+	"changelog" : {
+		"0.8" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MIN -> AT_MOST.",
+			"Migrated Fire Shield to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Acid Breath to SPELL_AFTER_ATTACK and SPECIFIC_SPELL_POWER.",
+			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER.",
+			"Replaced numeric melee and ranged damage-reduction subtypes in level-5 creatures."
+		]
+	},
 	"name" : "Court",
 	"description" : "New town: Court",
 	"author" : "Trith, zeryss, avatar",
 	"contact" : "http://heroescommunity.com/viewthread.php3?TID=36829",
-	"version" : "0.7",
+	"version" : "0.8",
 	"modType" : "Town",
 
 	"factions" :
