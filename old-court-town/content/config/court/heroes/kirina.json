@@ -1,40 +1,44 @@
 {
-	"kirina" : 
-	{
-
+	"kirina" : {
 		"class" : "sage",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kirina",
 			"biography" : "Kirina has a great talent for management, and under her leadership even the most run-down estate will quickly begin to bring in gold.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Gold}\r\n\r\nIncreases kingdom's income by 350 gold per day.",
 				"tooltip" : "+350 Gold",
 				"name" : "+350 Gold"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/kirina/spec-small.png",
 			"specialtyLarge" : "court/heroes/kirina/spec-large.png",
 			"large" : "court/heroes/kirina/portrait-large.png",
 			"small" : "court/heroes/kirina/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
-        "army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

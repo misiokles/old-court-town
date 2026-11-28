@@ -1,34 +1,32 @@
 {
-	"culv5":
-	{
-		"name" :
-		{
+	"culv5" : {
+		"name" : {
 			"plural" : "Dodos",
 			"singular" : "Dodo"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 16,
 			"min" : 8
 		},
 		"faction" : "court",
 		"aiValue" : 903,
 		"attack" : 10,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 400
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 12,
 			"min" : 6
 		},
-		"defense" :12,
+		"defense" : 12,
 		"fightValue" : 888,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv5.DEF",
-                        "animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv5map.def",
 			"iconSmall" : "court/iconsSmall/lv5s.bmp",
 			"iconLarge" : "court/iconsBig/lv5b.bmp",
@@ -38,17 +36,15 @@
 		"growth" : 3,
 		"hitPoints" : 55,
 		"level" : 5,
-		"upgrades":
-		[
+		"upgrades" : [
 			"culv5up"
 		],
-		"sound" :
-		{
-			"attack": "YBMHATTK.wav",
-			"defend": "YBMHDFND.wav",
-			"killed": "YBMHKILL.wav",
-			"move": "YBMHMOVE.wav",
-			"wince": "YBMHWNCE.wav"
+		"sound" : {
+			"attack" : "YBMHATTK.wav",
+			"defend" : "YBMHDFND.wav",
+			"killed" : "YBMHKILL.wav",
+			"move" : "YBMHMOVE.wav",
+			"wince" : "YBMHWNCE.wav"
 		},
 		"speed" : 6,
 		"abilities" : {
@@ -60,9 +56,9 @@
 				"icon" : "courtyard/icons/bonuses/e_fearl.png"
 			},
 			"damageReduction2" : {
-			"type" : "GENERAL_DAMAGE_REDUCTION",
-			"subtype" : "damageTypeRanged",
-			"val" : 25
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
+				"val" : 25
 			}
 		}
 	}

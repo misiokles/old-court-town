@@ -4,10 +4,19 @@
 			"object" : {
 				"templates" : {
 					"jungleAvXOblAy" : {
-						"animation" : "jungle/special/obelisks/AvXOblAy",  
-						"visitableFrom" : ["---", "-+-", "+++"],
-						"mask" : ["VV", "VA"],
-						"allowedTerrains" : ["jungle"]
+						"animation" : "jungle/special/obelisks/AvXOblAy",
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

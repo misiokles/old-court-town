@@ -1,39 +1,51 @@
 {
-	"sadul" : 
-	{
+	"sadul" : {
 		"class" : "sculptor",
 		"female" : false,
-                "texts" :
-		{
+		"texts" : {
 			"name" : "Toole Sadul",
 			"biography" : "Toole Sadul is a brilliant magician and alchemist, but sometimes his creations are strange, but that doesn't make them any less effective in battle.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the speed of Walkers or Bronze Walkers by 1 and their Attack and Defense skills by 5% for every 7 levels (rounded up).",
 				"tooltip" : "Creature Bonus: Walkers",
 				"name" : "Walkers"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/sadul/spec-small.bmp",
 			"specialtyLarge" : "court/heroes/sadul/spec-large.bmp",
 			"large" : "court/heroes/sadul/portrait-large.bmp",
 			"small" : "court/heroes/sadul/portrait-small.bmp"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "artillery", "level": "basic" },
-			{ "skill" : "offence", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "culv7"
-		}		
+		}
 	}
 }

@@ -1,72 +1,57 @@
 {
-	"culv2":
-	{
-		"name" :
-		{
+	"culv2" : {
+		"name" : {
 			"plural" : "Geese",
 			"singular" : "Goose"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 30,
 			"min" : 12
 		},
-		"faction": "court",
+		"faction" : "court",
 		"aiValue" : 127,
 		"fightValue" : 135,
 		"attack" : 6,
 		"defense" : 7,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 120
 		},
-		"damage" :
-		{
-			 "min" : 2,
-			 "max" : 4
+		"damage" : {
+			"min" : 2,
+			"max" : 4
 		},
 		"speed" : 5,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv2.def",
 			"map" : "court/map/creatures/lv2map.def",
 			"iconSmall" : "court/iconsSmall/lv2s.bmp",
 			"iconLarge" : "court/iconsBig/lv2b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10
 			}
-
 		},
 		"hitPoints" : 20,
 		"doubleWide" : true,
 		"growth" : 8,
 		"horde" : 4,
-		"upgrades":
-		[
+		"upgrades" : [
 			"culv2up"
 		],
-                "level" : 2,
-		"sound" :
-		{
-			"attack": "TROGATTK.wav",
-			"defend": "TROGDFND.wav",
-			"killed": "TROGKILL.wav",
-			"move": "TROGMOVE.wav",
-			"wince": "TROGWNCE.wav"
+		"level" : 2,
+		"sound" : {
+			"attack" : "TROGATTK.wav",
+			"defend" : "TROGDFND.wav",
+			"killed" : "TROGKILL.wav",
+			"move" : "TROGMOVE.wav",
+			"wince" : "TROGWNCE.wav"
 		},
-		"abilities" :
-		{
-
-            "noRetaliate" :
-			{
+		"abilities" : {
+			"noRetaliate" : {
 				"type" : "BLOCKS_RETALIATION"
 			}
-
 		}
-
 	}
 }

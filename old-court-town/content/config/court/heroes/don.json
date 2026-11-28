@@ -1,34 +1,40 @@
 {
-	"don" :
-	{
+	"don" : {
 		"class" : "sculptor",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Don Minor",
 			"biography" : "Don Minor is a very withdrawn person who trusts no one and prefers to spend his time with birds.t",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Geese and Royal Geese}\r\n\r\nIncreases Speed of any Geese or Royal Geese by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Geese",
 				"name" : "Geese"
 			}
-		}, 
-		"images" :
-		{
+		},
+		"images" : {
 			"specialtySmall" : "court/heroes/don/spec-small.png",
 			"specialtyLarge" : "court/heroes/don/spec-large.png",
 			"large" : "court/heroes/don/portrait-large.png",
 			"small" : "court/heroes/don/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -38,9 +44,9 @@
 				"skill" : "resistance"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "culv2"
-		}		
+		}
 	}
 }

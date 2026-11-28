@@ -4,10 +4,20 @@
 			"object" : {
 				"templates" : {
 					"jungleSubgate01" : {
-						"animation" :  "jungle/special/subgates/AVSUG001",   
-						"visitableFrom" : ["---", "+++", "+++"],
-						"mask" : [  "VVVV", "VVVV", "VBAB"],
-						"allowedTerrains" : ["jungle"]
+						"animation" : "jungle/special/subgates/AVSUG001",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VBAB"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

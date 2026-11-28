@@ -1,40 +1,51 @@
 {
-	"victoria" : 
-	{
+	"victoria" : {
 		"class" : "sculptor",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Victoria",
-			"biography" : "Victoria had the makings of a leader from childhood, and thanks to her tenacity and charisma, she became the most formidable woman among the noblewomen.", 
-			"specialty" :
-			{
+			"biography" : "Victoria had the makings of a leader from childhood, and thanks to her tenacity and charisma, she became the most formidable woman among the noblewomen.",
+			"specialty" : {
 				"description" : "{Baronesses and Countesses}\r\n\r\nIncreases Speed of any Baronesses or Countesses by 1 and their Attack and Defense skills by 5% for every 4 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Baronesses",
 				"name" : "Baronesses"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "court/heroes/victoria/spec-small.png",
 			"specialtyLarge" : "court/heroes/victoria/spec-large.png",
 			"large" : "court/heroes/victoria/portrait-large.png",
 			"small" : "court/heroes/victoria/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "archery", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "archery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "culv4"
-		}		
+		}
 	}
 }

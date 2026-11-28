@@ -1,39 +1,39 @@
 {
-	"sculptor" :
-	{
+	"sculptor" : {
 		"name" : "Sculptor",
 		"commander" : "cuThane",
-		"animation" :
-		{
-			"battle" : 
-			{
+		"animation" : {
+			"battle" : {
 				"female" : "court/heroes/battleMentat",
-				"male"   : "court/heroes/battleMentat"
+				"male" : "court/heroes/battleMentat"
 			}
 		},
-		"mapObject" : { "templates" : { "default" : { "animation" : "court/heroes/mapMentat" } } },		
-		"affinity" : "might",		
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "court/heroes/mapMentat"
+				}
+			}
+		},
+		"affinity" : "might",
 		"faction" : "court",
-		"primarySkills" :
-		{
+		"primarySkills" : {
 			"attack" : 2,
 			"defence" : 1,
 			"knowledge" : 1,
 			"spellpower" : 2
 		},
-		"lowLevelChance" :
-		{
-			"attack"     : 30,
-			"defence"    : 50,
+		"lowLevelChance" : {
+			"attack" : 30,
+			"defence" : 50,
 			"spellpower" : 10,
-			"knowledge"  : 10
+			"knowledge" : 10
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 30,
-			"defence"    : 30,
+		"highLevelChance" : {
+			"attack" : 30,
+			"defence" : 30,
 			"spellpower" : 20,
-			"knowledge"  : 20
+			"knowledge" : 20
 		},
 		"secondarySkills" : {
 			"airMagic" : 3,
@@ -66,9 +66,8 @@
 			"firstAid" : 1
 		},
 		"defaultTavern" : 5,
-		
-		"tavern" :
-		{
+
+		"tavern" : {
 			"castle" : 7,
 			"conflux" : 5,
 			"court" : 8,

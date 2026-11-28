@@ -3,92 +3,154 @@
 		"types" : {
 			"cuGarden" : {
 				"name" : "Garden",
-				"creatures" : [[ "culv1" ]],
+				"creatures" : [
+					[
+						"culv1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-1.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW1.def"
 			},
 			"cuTree" : {
 				"name" : "Tree",
-				"creatures" : [[ "culv2" ]],
+				"creatures" : [
+					[
+						"culv2"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-2.def",
-						"mask" : [ "BBB", "BAB" ]
+						"mask" : [
+							"BBB",
+							"BAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW2.def"
 			},
 			"cuCorral" : {
 				"name" : "Corral",
-				"creatures" : [[ "culv3" ]],
+				"creatures" : [
+					[
+						"culv3"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "court/map/dwellings/dwelling-3.def",
-						"mask" : [ "VVV", "VBB", "ABB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"ABB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW3.def"
 			},
 			"cuPalace" : {
 				"name" : "Palace",
-				"creatures" : [[ "culv4" ]],
+				"creatures" : [
+					[
+						"culv4"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-4.def",
-						"mask" : [ "VVV", "BBB", "BAB" ]
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW4.def"
 			},
 			"cuNest" : {
 				"name" : "Nest",
-				"creatures" : [[ "culv5" ]],
+				"creatures" : [
+					[
+						"culv5"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-5.def",
-						"mask" : [ "VBB", "VAB" ]
+						"mask" : [
+							"VBB",
+							"VAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW5.def"
 			},
 			"cuWorkshop" : {
 				"name" : "Workshop",
-				"creatures" : [[ "culv6" ]],
+				"creatures" : [
+					[
+						"culv6"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-6.def",
-						"mask" : [ "VVV", "VBB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW6.def"
 			},
 			"cuAlchemicalFactory" : {
 				"name" : "The Alchemical Factory",
-				"creatures" : [[ "culv7" ]],
+				"creatures" : [
+					[
+						"culv7"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-7.def",
-						"mask" : [ "VVVV", "VVBB", "VVAB" ]
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VVAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW7.def"
 			},
 			"cuCastle" : {
 				"name" : "Castle",
-				"creatures" : [[ "culv5net" ]],
+				"creatures" : [
+					[
+						"culv5net"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-8.def",
-						"mask" : [ "VVV", "VBV", "BAB" ]
+						"mask" : [
+							"VVV",
+							"VBV",
+							"BAB"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "court/map/dwellings/flagports/CourtDW8.def"

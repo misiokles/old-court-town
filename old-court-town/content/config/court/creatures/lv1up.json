@@ -1,13 +1,10 @@
 {
-	"culv1up":
-	{
-		"name" :
-		{
+	"culv1up" : {
+		"name" : {
 			"plural" : "Ferocious Mandrakes",
 			"singular" : "Fierce Mandrake"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 30,
 			"min" : 20
 		},
@@ -15,54 +12,53 @@
 		"aiValue" : 110,
 		"attack" : 6,
 		"hasDoubleWeek" : true,
-        "cost" :
-		{
+		"cost" : {
 			"gold" : 75
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 3,
 			"min" : 1
 		},
 		"defense" : 5,
 		"fightValue" : 110,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv1up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv1upmap.def",
 			"iconSmall" : "court/iconsSmall/lv1ups.bmp",
 			"iconLarge" : "court/iconsBig/lv1upb.bmp",
-			"timeBetweenFidgets" : 1,
+			"timeBetweenFidgets" : 1
+		},
 
-			},
-
-        "growth" : 15,
+		"growth" : 15,
 		"hitPoints" : 8,
-        "level" : 1,
-		"sound" :
-		{
-			"attack": "ITRGATTK.wav",
-			"defend": "ITRGDFND.wav",
-			"killed": "ITRGKILL.wav",
-			"move": "ITRGMOVE.wav",
-			"wince": "ITRGWNCE.wav"
-           
+		"level" : 1,
+		"sound" : {
+			"attack" : "ITRGATTK.wav",
+			"defend" : "ITRGDFND.wav",
+			"killed" : "ITRGKILL.wav",
+			"move" : "ITRGMOVE.wav",
+			"wince" : "ITRGWNCE.wav"
 		},
 		"speed" : 5,
-		"abilities":
-		{
-		"binds" :
-			{
+		"abilities" : {
+			"binds" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.bind",
 				"val" : 15
-		},
-		 "spellPoison" : {
+			},
+			"spellPoison" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "poison",
 				"val" : 25,
-				"addInfo" : [1,1]
+				"addInfo" : [
+					1,
+					1
+				]
 			}
 		}
 	}

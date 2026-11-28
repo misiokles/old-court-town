@@ -1,8 +1,6 @@
 {
-	"court" :
-	{
-		"town" :
-		{
+	"court" : {
+		"town" : {
 			"guildSpells" : {
 				"airShield" : 2,
 				"antiMagic" : 10,
@@ -65,9 +63,8 @@
 				"sacrifice" : 5,
 				"fly" : 2,
 				"dimensionDoor" : 1,
-				"magicMirror" : 4,
+				"magicMirror" : 4
 			}
 		}
 	}
 }
-

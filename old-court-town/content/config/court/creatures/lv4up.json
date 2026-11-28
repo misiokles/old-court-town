@@ -1,13 +1,10 @@
 {
-	"culv4up":
-	{
-		"name" :
-		{
+	"culv4up" : {
+		"name" : {
 			"plural" : "Countesses",
 			"singular" : "Countess"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 16,
 			"min" : 10
 		},
@@ -15,31 +12,30 @@
 		"aiValue" : 1001,
 		"attack" : 12,
 		"hasDoubleWeek" : true,
-                "cost" : 
-		{
+		"cost" : {
 			"gold" : 450
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 9,
 			"min" : 7
 		},
 		"defense" : 9,
 		"fightValue" : 990,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv4up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv4upmap.def",
 			"iconSmall" : "court/iconsSmall/lv4ups.bmp",
 			"iconLarge" : "court/iconsBig/lv4upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "court/battle/creatures/projectile/SHOT208.DEF",
-			    "attackClimaxFrame" : 8,
-				"offset" :
-				{
+				"attackClimaxFrame" : 8,
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -47,41 +43,48 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
-			},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
 		},
 		"growth" : 4,
 		"hitPoints" : 30,
 		"level" : 4,
 		"shots" : 24,
-		"sound" :
-		{
-			"attack": "MONKATTK.wav",
-			"defend": "MONKDFND.wav",
-			"killed": "MONKKILL.wav",
-			"move": "MONKMOVE.wav",
-			"shoot": "MONKSHOT.wav",
-			"wince": "MONKWNCE.wav"
+		"sound" : {
+			"attack" : "MONKATTK.wav",
+			"defend" : "MONKDFND.wav",
+			"killed" : "MONKKILL.wav",
+			"move" : "MONKMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "MONKWNCE.wav"
 		},
 		"speed" : 7,
-		"abilities": 
-		{
-			"shooter" :
-			{
+		"abilities" : {
+			"shooter" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			},
-			"noWallPenalty" :
-			{
+			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY"
 			},
-			"reduceSpellCost" : 
-			{
+			"reduceSpellCost" : {
 				"type" : "CHANGES_SPELL_COST_FOR_ALLY",
-				"val" :  2
+				"val" : 2
 			}
 		}
 	}

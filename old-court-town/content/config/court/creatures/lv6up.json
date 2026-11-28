@@ -1,34 +1,32 @@
 {
-	"culv6up":
-	{
-		"name" :
-		{
+	"culv6up" : {
+		"name" : {
 			"plural" : "Sculpture Guards",
 			"singular" : "Sculpture Guard"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 9,
 			"min" : 4
 		},
 		"faction" : "court",
 		"aiValue" : 2422,
 		"attack" : 16,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1600
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 20,
 			"min" : 15
 		},
 		"defense" : 16,
 		"fightValue" : 1852,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv6up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv6upmap.def",
 			"iconSmall" : "court/iconsSmall/lv6ups.bmp",
 			"iconLarge" : "court/iconsBig/lv6upb.bmp",
@@ -38,33 +36,34 @@
 		"growth" : 2,
 		"hitPoints" : 110,
 		"level" : 6,
-		"sound" :
-		{
-			"attack": "OGREATTK.wav",
-			"defend": "OGREDFND.wav",
-			"killed": "OGREKILL.wav",
-			"move": "OGREMOVE.wav",
-			"wince": "OGREWNCE.wav"
-                     
+		"sound" : {
+			"attack" : "OGREATTK.wav",
+			"defend" : "OGREDFND.wav",
+			"killed" : "OGREKILL.wav",
+			"move" : "OGREMOVE.wav",
+			"wince" : "OGREWNCE.wav"
 		},
 		"speed" : 7,
-		"abilities" :
-		{
-                "nonliving" : 
-			{
+		"abilities" : {
+			"nonliving" : {
 				"type" : "NON_LIVING"
 			},
-		"acidBreath" :
-			{"type": "SPELL_AFTER_ATTACK", "val": 30, "subtype": "acidBreathDamage"},
-"acidBreathV18" : {"type": "SPECIFIC_SPELL_POWER", "val": 10, "subtype": "acidBreathDamage"},
-			"reduceDefence" :
-			{
+			"acidBreath" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"val" : 30,
+				"subtype" : "acidBreathDamage"
+			},
+			"acidBreathV18" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"val" : 10,
+				"subtype" : "acidBreathDamage"
+			},
+			"reduceDefence" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.acidBreath",
 				"val" : 20
 			},
-             "threeHeads" : 
-			 {
+			"threeHeads" : {
 				"type" : "THREE_HEADED_ATTACK"
 			}
 		}

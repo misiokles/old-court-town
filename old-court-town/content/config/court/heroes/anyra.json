@@ -1,40 +1,54 @@
 {
-	"anyra" : 
-	{
+	"anyra" : {
 		"class" : "sage",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Anyra",
 			"biography" : "Anira has keen eyesight and an understanding of magic: nothing escapes her eyes.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Eagl Eye}\r\n\r\nReceives a 5% per level bonus to Eagl eEye skill.",
 				"tooltip" : "Secondary Skill Bonus: Eagl Eye",
 				"name" : "Eagl Eye"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/anyra/spec-small.png",
 			"specialtyLarge" : "court/heroes/anyra/spec-large.png",
 			"large" : "court/heroes/anyra/portrait-large.png",
 			"small" : "court/heroes/anyra/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-        "spellbook": [ "protectAir" ],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "eagleEye", "level": "basic" }
+		"spellbook" : [
+			"protectAir"
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "eagleEye",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "eagleEye"
-		}		
+		}
 	}
 }

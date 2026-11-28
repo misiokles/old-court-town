@@ -1,10 +1,8 @@
 {
-	"zaxim" : 
-	{
+	"zaxim" : {
 		"class" : "sculptor",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Zaxim",
 			"biography" : "Zaxim is a great traveler, and from one of his trips he brought back some strange chicks that later grew into beautiful birds, but he became a great leader to everyone, and that is why under his leadership all the dodos fight even more fiercely..",
 			"specialty" : {
@@ -13,18 +11,28 @@
 				"tooltip" : "Creature Bonus: Dodos"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/zaxim/spec-small.png",
 			"specialtyLarge" : "court/heroes/zaxim/spec-large.png",
 			"large" : "court/heroes/zaxim/portrait-large.png",
 			"small" : "court/heroes/zaxim/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
 		"skills" : [
 			{
@@ -38,6 +46,6 @@
 		],
 		"specialty" : {
 			"creature" : "culv5"
-		}		
+		}
 	}
 }

@@ -1,44 +1,144 @@
 {
 	"court" : {
 		"alignment" : "good",
-		"creatureBackground" : { "120px" : "court/creature-bg-120px", "130px" : "court/creature-bg-130px" },
+		"creatureBackground" : {
+			"120px" : "court/creature-bg-120px",
+			"130px" : "court/creature-bg-130px"
+		},
 		"name" : "Court",
 		"nativeTerrain" : "grass",
-		"town" :
-		{
+		"town" : {
 			"musicTheme" : "music/court/theme",
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
-			"townBackground": "court/town-screen/background",
-			"guildWindow": "court/town-screen/mage-guild",
-			"hallBackground": "TPTHBKFR",
-			"hallSlots":
-			[
-				[ [ "villageHall", "townHall", "cityHall", "capitol" ], [ "fort", "citadel", "castle" ], [ "tavern" ], [ "blacksmith" ] ],
-				[ [ "marketplace", "resourceSilo" ], [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ], [ "shipyard" ] ],
-				[ [ "special2", "special3" ], [ "special1" ], [ "horde1", "horde1Upgr" ] ],
-				[ [ "dwellingLvl1", "dwellingUpLvl1" ], [ "dwellingLvl2", "dwellingUpLvl2" ], [ "dwellingLvl3", "dwellingUpLvl3" ], [ "dwellingLvl4", "dwellingUpLvl4" ] ],
-				[ [ "dwellingLvl5", "dwellingUpLvl5" ], [ "dwellingLvl6", "dwellingUpLvl6" ], [ "dwellingLvl7", "dwellingUpLvl7", "dwellingUp2Lvl7" ],  ]
+			"townBackground" : "court/town-screen/background",
+			"guildWindow" : "court/town-screen/mage-guild",
+			"hallBackground" : "TPTHBKFR",
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard"
+					]
+				],
+				[
+					[
+						"special2",
+						"special3"
+					],
+					[
+						"special1"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7",
+						"dwellingUp2Lvl7"
+					]
+				]
 			],
-			"creatures" :
-			[
-				[ "culv1", "culv1up" ],
-				[ "culv2", "culv2up" ],
-				[ "culv3", "culv3up" ],
-			    [ "culv4", "culv4up" ],	
-				[ "culv5", "culv5up" ],
-				[ "culv6", "culv6up"],
-				[ "culv7", "culv7up", "culv7up2" ],
+			"creatures" : [
+				[
+					"culv1",
+					"culv1up"
+				],
+				[
+					"culv2",
+					"culv2up"
+				],
+				[
+					"culv3",
+					"culv3up"
+				],
+				[
+					"culv4",
+					"culv4up"
+				],
+				[
+					"culv5",
+					"culv5up"
+				],
+				[
+					"culv6",
+					"culv6up"
+				],
+				[
+					"culv7",
+					"culv7up",
+					"culv7up2"
+				]
 			],
 			"moatAbility" : "castleMoat",
-			"horde" : [ 1, -1 ],
+			"horde" : [
+				1,
+				-1
+			],
 			"mageGuild" : 5,
 			"primaryResource" : "gems",
-			"warMachine" :  "ammoCart",
+			"warMachine" : "ammoCart",
 			"buildingsIcons" : "court/town-hall.def",
-			"icons" :
-			{
+			"icons" : {
 				"village" : {
 					"normal" : {
 						"small" : "court/icons/hall-small.bmp",
@@ -63,20 +163,62 @@
 
 			"mapObject" : {
 				"filters" : {
-					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
 				},
 				"templates" : {
-					"capitol" : { "animation" : "court/map/town-capitol.def" },
-					"castle"  : { "animation" : "court/map/town-castle.def" },
-					"citadel" : { "animation" : "court/map/town-citadel.def" },
-					"fort"    : { "animation" : "court/map/town-fort.def" },
-					"village" : { "animation" : "court/map/town-village.def" }
+					"capitol" : {
+						"animation" : "court/map/town-capitol.def"
+					},
+					"castle" : {
+						"animation" : "court/map/town-castle.def"
+					},
+					"citadel" : {
+						"animation" : "court/map/town-citadel.def"
+					},
+					"fort" : {
+						"animation" : "court/map/town-fort.def"
+					},
+					"village" : {
+						"animation" : "court/map/town-village.def"
+					}
 				}
 			},
-			"names" :
-			[
+			"names" : [
 				"Verdina Smaragdina",
 				"Burg Brennen",
 				"Burg Grels",
@@ -95,28 +237,27 @@
 				"Furnace Gate",
 				"Al Londe"
 			],
-			"tavern" :
-			{
-				"knight"       : 5,
-				"cleric"       : 5,
-				"ranger"       : 5,
-				"druid"        : 5,
-				"alchemist"    : 5,
-				"wizard"       : 5,
-				"demoniac"     : 5,
-				"heretic"      : 5,
-				"deathknight"  : 5,
-				"necromancer"  : 5,
-				"warlock"      : 5,
-				"overlord"     : 5,
-				"barbarian"    : 5,
-				"battlemage"   : 5,
-				"beastmaster"  : 5,
-				"witch"        : 5,
+			"tavern" : {
+				"knight" : 5,
+				"cleric" : 5,
+				"ranger" : 5,
+				"druid" : 5,
+				"alchemist" : 5,
+				"wizard" : 5,
+				"demoniac" : 5,
+				"heretic" : 5,
+				"deathknight" : 5,
+				"necromancer" : 5,
+				"warlock" : 5,
+				"overlord" : 5,
+				"barbarian" : 5,
+				"battlemage" : 5,
+				"beastmaster" : 5,
+				"witch" : 5,
 				"planeswalker" : 5,
 				"elementalist" : 5,
-				"sculptor"       : 5,
-				"sage"  : 5
+				"sculptor" : 5,
+				"sage" : 5
 			}
 		}
 	}

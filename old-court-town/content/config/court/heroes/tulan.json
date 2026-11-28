@@ -1,35 +1,41 @@
 {
-	"tulan" :
-	{
+	"tulan" : {
 		"class" : "sculptor",
 		"female" : false,
-		
-		"texts" :
-		{
+
+		"texts" : {
 			"name" : "Tulan",
 			"biography" : "Tulan's innate gift for understanding animals works wonders in battle",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Pigs and Fiery Pigs}\r\n\r\nIncreases the Attack and Defence of any Pigs or Fiery Pigs for each level attained after 3th level.",
 				"tooltip" : "Creature Bonus: Pigs",
 				"name" : "Pigs"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/tulan/spec-small.png",
 			"specialtyLarge" : "court/heroes/tulan/spec-large.png",
 			"large" : "court/heroes/tulan/portrait-large.png",
 			"small" : "court/heroes/tulan/portrait-small.png"
 		},
-        "army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
@@ -39,9 +45,9 @@
 				"skill" : "offence"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "culv3"
-		}		
+		}
 	}
 }

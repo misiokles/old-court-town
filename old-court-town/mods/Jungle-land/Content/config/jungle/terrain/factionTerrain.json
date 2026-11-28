@@ -1,6 +1,5 @@
 {
-	"court:court" :
-	{
-		"nativeTerrain": "jungle"
+	"court:court" : {
+		"nativeTerrain" : "jungle"
 	}
 }

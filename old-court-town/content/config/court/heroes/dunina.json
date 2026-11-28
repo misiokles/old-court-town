@@ -1,46 +1,56 @@
 {
-	"dunina" : 
-	{
+	"dunina" : {
 		"class" : "sage",
 		"female" : true,
-                 "texts" :
-		{
+		"texts" : {
 			"name" : "Dunina",
 			"biography" : "Dunina has been interested in mystical practices since childhood and understands perfectly what needs to be done to quickly restore her magical powers.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill.",
 				"tooltip" : "Secondary Skill Bonus: Mysticism",
 				"name" : "Mysticism"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/dunina/spec-small.png",
 			"specialtyLarge" : "court/heroes/dunina/spec-large.png",
 			"large" : "court/heroes/dunina/portrait-large.png",
 			"small" : "court/heroes/dunina/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "mysticism", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "mysticism",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "mysticism"
-		}		
+		}
 	}
 }
-

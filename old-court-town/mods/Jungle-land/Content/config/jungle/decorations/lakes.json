@@ -2,21 +2,36 @@
 	"core:lake" : {
 		"types" : {
 			"object" : {
-				"templates" : {	
+				"templates" : {
 					"junLanLak00" : {
 						"animation" : "jungle/decorations/lakes/junLanLak00",
-						"mask" : [ "VBBBBVV", "VBBBBBV","VVBBBBV" ],
-						"allowedTerrains": [ "jungle" ]
+						"mask" : [
+							"VBBBBVV",
+							"VBBBBBV",
+							"VVBBBBV"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					},
 					"junLanLak01" : {
 						"animation" : "jungle/decorations/lakes/junLanLak01",
-						"mask" : [ "VBBB","VBBB" ],
-						"allowedTerrains": [ "jungle" ]
+						"mask" : [
+							"VBBB",
+							"VBBB"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					},
 					"junLanLak02" : {
 						"animation" : "jungle/decorations/lakes/junLanLak02",
-						"mask" : [ "BBB" ],
-						"allowedTerrains": [ "jungle" ]
+						"mask" : [
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

@@ -1,4 +1,3 @@
-
 {
 	"changelog" : {
 		"0.8" : [
@@ -16,47 +15,40 @@
 	"version" : "0.8",
 	"modType" : "Town",
 
-	"factions" :
-	[
+	"factions" : [
 		"config/court/town/buildings.json",
 		"config/court/town/faction.json",
 		"config/court/town/siege.json",
 		"config/court/town/spells.json",
 		"config/court/town/structures.json",
 		"config/court/town/puzzle.json"
-
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/court/creatures/lv1.json",
 		"config/court/creatures/lv1up.json",
-        "config/court/creatures/lv2.json",
+		"config/court/creatures/lv2.json",
 		"config/court/creatures/lv2up.json",
 		"config/court/creatures/lv3.json",
 		"config/court/creatures/lv3up.json",
 		"config/court/creatures/lv4.json",
 		"config/court/creatures/lv4up.json",
-        "config/court/creatures/lv5.json",
+		"config/court/creatures/lv5.json",
 		"config/court/creatures/lv5up.json",
-        "config/court/creatures/lv5net.json",
-        "config/court/creatures/lv6.json",
+		"config/court/creatures/lv5net.json",
+		"config/court/creatures/lv6.json",
 		"config/court/creatures/lv6up.json",
 		"config/court/creatures/lv7.json",
 		"config/court/creatures/lv7up.json",
 		"config/court/creatures/lv7up2.json",
-       "config/court/creatures/commander.json"
-		
+		"config/court/creatures/commander.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/court/classes/sage.json",
 		"config/court/classes/sculptor.json"
-
 	],
 
-	"heroes" :
-	[
-          "config/court/heroes/anyra.json",
+	"heroes" : [
+		"config/court/heroes/anyra.json",
 		"config/court/heroes/arbroks.json",
 		"config/court/heroes/berok.json",
 		"config/court/heroes/don.json",
@@ -73,7 +65,8 @@
 		"config/court/heroes/victoria.json",
 		"config/court/heroes/yuldra.json",
 		"config/court/heroes/zaxim.json"
-		
 	],
-	"objects" : [ "config/court/dwellings" ]
+	"objects" : [
+		"config/court/dwellings"
+	]
 }

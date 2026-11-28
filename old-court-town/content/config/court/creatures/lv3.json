@@ -1,69 +1,57 @@
 {
-	"culv3":
-	{
-		"advMapAmount" :
-		{
-			 "max" : 24,
+	"culv3" : {
+		"advMapAmount" : {
+			"max" : 24,
 			"min" : 12
 		},
-		"name" :
-		{
+		"name" : {
 			"plural" : "Pigs",
 			"singular" : "Pig"
 		},
-		"faction": "court",
+		"faction" : "court",
 		"aiValue" : 230,
 		"fightValue" : 235,
 		"attack" : 8,
 		"defense" : 10,
-		"cost" :
-		{
-			"gold" :200
+		"cost" : {
+			"gold" : 200
 		},
-		"damage" :
-		{
-			  "max" : 6,
-			  "min" : 3
+		"damage" : {
+			"max" : 6,
+			"min" : 3
 		},
 		"speed" : 7,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv3.def",
 			"map" : "court/map/creatures/lv3map.def",
 			"iconSmall" : "court/iconsSmall/lv3s.bmp",
 			"iconLarge" : "court/iconsBig/lv3b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10
 			}
-
 		},
 		"hitPoints" : 25,
 		"doubleWide" : true,
 		"growth" : 6,
-		"upgrades":
-		[
+		"upgrades" : [
 			"culv3up"
 		],
-                "level" : 3,
-		"sound" :
-		{
-			"attack": "BOARATTK.wav",
-			"defend": "BOARDFND.wav",
-			"killed": "BOARKILL.wav",
-			"move": "BOARMOVE.wav",
-			"wince": "BOARWNCE.wav"
+		"level" : 3,
+		"sound" : {
+			"attack" : "BOARATTK.wav",
+			"defend" : "BOARDFND.wav",
+			"killed" : "BOARKILL.wav",
+			"move" : "BOARMOVE.wav",
+			"wince" : "BOARWNCE.wav"
 		},
-		"abilities" :
-		{
-			"jousting":
-			{
-				"type": "JOUSTING",
-				"val": 5
+		"abilities" : {
+			"jousting" : {
+				"type" : "JOUSTING",
+				"val" : 5
 			}
-		}	
+		}
 	}
 }

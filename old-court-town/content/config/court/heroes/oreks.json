@@ -1,10 +1,8 @@
 {
-	"oreks" : 
-	{
+	"oreks" : {
 		"class" : "sage",
 		"female" : false,
-        "texts" :
-		{
+		"texts" : {
 			"name" : "Oreks",
 			"biography" : "Oreks is a renowned adventurer who loves to travel and has been saved many times by his ability to make his skin harder than stone.",
 			"specialty" : {
@@ -13,25 +11,41 @@
 				"name" : "Stone Skin"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "court/heroes/oreks/spec-small.png",
 			"specialtyLarge" : "court/heroes/oreks/spec-large.png",
 			"large" : "court/heroes/oreks/portrait-large.png",
 			"small" : "court/heroes/oreks/portrait-small.png"
 		},
-        "spellbook": [ "stoneSkin" ],
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"spellbook" : [
+			"stoneSkin"
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "earthMagic", "level": "basic" }
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "earthMagic",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {

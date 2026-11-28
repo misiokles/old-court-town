@@ -1,39 +1,39 @@
 {
-	"sage" :
-	{
+	"sage" : {
 		"name" : "Sage",
 		"commander" : "cuThane",
-		"animation" :
-		{
-			"battle" : 
-			{
+		"animation" : {
+			"battle" : {
 				"female" : "court/heroes/battlephilosopher",
-				"male"   : "court/heroes/battlephilosopher"
+				"male" : "court/heroes/battlephilosopher"
 			}
 		},
-		"mapObject" : { "templates" : { "default" : { "animation" : "court/heroes/mapphilosopher" } } },		
-		"faction" : "court",		
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "court/heroes/mapphilosopher"
+				}
+			}
+		},
+		"faction" : "court",
 		"affinity" : "magic",
-		"primarySkills" :
-		{
+		"primarySkills" : {
 			"attack" : 1,
 			"defence" : 0,
 			"knowledge" : 1,
 			"spellpower" : 3
 		},
-		"lowLevelChance" :
-		{
-			"attack"     : 5,
-			"defence"    : 15,
+		"lowLevelChance" : {
+			"attack" : 5,
+			"defence" : 15,
 			"spellpower" : 40,
-			"knowledge"  : 40
+			"knowledge" : 40
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 20,
-			"defence"    : 20,
+		"highLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
 			"spellpower" : 30,
-			"knowledge"  : 30
+			"knowledge" : 30
 		},
 		"secondarySkills" : {
 			"airMagic" : 4,
@@ -66,9 +66,8 @@
 			"firstAid" : 4
 		},
 		"defaultTavern" : 5,
-		
-		"tavern" :
-		{
+
+		"tavern" : {
 			"castle" : 5,
 			"conflux" : 7,
 			"court" : 8,

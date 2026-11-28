@@ -1,67 +1,60 @@
 {
-	"culv3up":
-	{
-		"advMapAmount" :
-		{
-			 "max" : 20,
+	"culv3up" : {
+		"advMapAmount" : {
+			"max" : 20,
 			"min" : 11
 		},
-		"name" :
-		{
+		"name" : {
 			"plural" : "Fiery Pigs",
 			"singular" : "Fiery Pig"
 		},
-		"faction": "court",
+		"faction" : "court",
 		"aiValue" : 230,
 		"fightValue" : 260,
-		"attack" :  9,
+		"attack" : 9,
 		"defense" : 9,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 240
 		},
-		"damage" :
-		{
-			 "max" : 6,
-			 "min" : 3
+		"damage" : {
+			"max" : 6,
+			"min" : 3
 		},
 		"speed" : 9,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv3up.def",
 			"map" : "court/map/creatures/lv3upmap.def",
 			"iconSmall" : "court/iconsSmall/lv3ups.bmp",
 			"iconLarge" : "court/iconsBig/lv3upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10
 			}
-
 		},
 		"hitPoints" : 30,
 		"doubleWide" : true,
 		"growth" : 6,
-		"level" : 3,		
-		"sound" :
-		{
-			"attack": "BOARATTK.wav",
-			"defend": "BOARDFND.wav",
-			"killed": "BOARKILL.wav",
-			"move": "BOARMOVE.wav",
-			"wince": "BOARWNCE.wav"
+		"level" : 3,
+		"sound" : {
+			"attack" : "BOARATTK.wav",
+			"defend" : "BOARDFND.wav",
+			"killed" : "BOARKILL.wav",
+			"move" : "BOARMOVE.wav",
+			"wince" : "BOARWNCE.wav"
 		},
-		"abilities" :
-		{
-			"jousting":
-			{
-				"type": "JOUSTING",
-				"val": 5
+		"abilities" : {
+			"jousting" : {
+				"type" : "JOUSTING",
+				"val" : 5
 			},
-			"fireShield" :
-			{"type": "COMBAT_EVENT_TRIGGER", "val": 15, "subtype": "fireShield", "addInfo": {}}
-		}	
+			"fireShield" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"val" : 15,
+				"subtype" : "fireShield",
+				"addInfo" : {}
+			}
+		}
 	}
 }

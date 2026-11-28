@@ -1,40 +1,33 @@
 {
-	"cuThane":
-	{
-		"name" :
-		{
+	"cuThane" : {
+		"name" : {
 			"plural" : "Thanes",
 			"singular" : "Thane"
 		},
 		"faction" : "court",
 		"aiValue" : 680,
 		"attack" : 7,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 17,
 			"min" : 14
 		},
 		"defense" : 7,
 		"fightValue" : 628,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/commander.def",
 			"map" : "court/map/creatures/mapcommander.def",
 			"iconSmall" : "court/iconsSmall/commander.bmp",
 			"iconLarge" : "court/iconsBig/commander.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
 				"attackClimaxFrame" : 4,
-				"offset" :
-				{
+				"offset" : {
 					"lowerX" : 62,
 					"lowerY" : -93,
 					"middleX" : 62,
@@ -42,7 +35,20 @@
 					"upperX" : 62,
 					"upperY" : -93
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
 		"growth" : 1,
@@ -51,40 +57,33 @@
 		"shots" : 24,
 		"special" : true,
 		"doubleWide" : false,
-		"sound" :
-		{
-			"attack": "MONKATTK.wav",
-			"defend": "MONKDFND.wav",
-			"killed": "MONKKILL.wav",
-			"move": "MONKMOVE.wav",
-			"shoot": "MONKSHOT.wav",
-			"wince": "MONKWNCE.wav"
- 		},
+		"sound" : {
+			"attack" : "MONKATTK.wav",
+			"defend" : "MONKDFND.wav",
+			"killed" : "MONKKILL.wav",
+			"move" : "MONKMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "MONKWNCE.wav"
+		},
 		"speed" : 5,
-		"abilities" :
-		{
-			"canShoot" :
-			{
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-                        },
-		      "immuneToMind" : 
-			{
+			},
+			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 3
 			},
-			"castPrecision" :
-			{
+			"castPrecision" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "spell.precision",
+				"subtype" : "spell.precision"
 			}
-		}	
+		}
 	}
 }

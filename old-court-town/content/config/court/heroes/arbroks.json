@@ -1,47 +1,56 @@
 {
-	"arbroks" :
-	{
+	"arbroks" : {
 		"class" : "sage",
 		"female" : false,
 
-
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Arbroks",
 			"biography" : "Arbrox has a keen understanding of magic and is always striving to perfect his spells.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill.",
 				"tooltip" : "Receives a 5% per level bonus to Sorcery skill.",
 				"name" : "Sorcery"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "court/heroes/arbroks/spec-small.png",
 			"specialtyLarge" : "court/heroes/arbroks/spec-large.png",
 			"large" : "court/heroes/arbroks/portrait-large.png",
 			"small" : "court/heroes/arbroks/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
-        "army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "sorcery", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "sorcery"
-		}		
+		}
 	}
 }

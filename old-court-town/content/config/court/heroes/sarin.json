@@ -1,37 +1,51 @@
 {
-	"sarin" : 
-	{
+	"sarin" : {
 		"class" : "sage",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Sarin",
 			"biography" : "Sarin is capable of depriving everyone of their strength with a slight wave of his hand.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "{Weakness}\r\n\r\nReceives a 5% per level bonus to Weakness spell.",
 				"tooltip" : "Spell Bonus: Weakness",
 				"name" : "Weakness"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/sarin/spec-small.png",
 			"specialtyLarge" : "court/heroes/sarin/spec-large.png",
 			"large" : "court/heroes/sarin/portrait-large.png",
 			"small" : "court/heroes/sarin/portrait-small.png"
 		},
-        "spellbook": [ "weakness" ],
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"spellbook" : [
+			"weakness"
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "waterMagic", "level": "basic" }
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "waterMagic",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {

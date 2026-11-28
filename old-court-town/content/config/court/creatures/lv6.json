@@ -1,35 +1,32 @@
 {
-	"culv6":
-	{
-		"name" :
-		{
+	"culv6" : {
+		"name" : {
 			"plural" : "Sculptures",
 			"singular" : "Sculpture"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 4
 		},
 		"faction" : "court",
 		"aiValue" : 1840,
 		"attack" : 15,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1100
-			
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 20,
 			"min" : 15
 		},
 		"defense" : 15,
 		"fightValue" : 1654,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv6.DEF",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv6map.def",
 			"iconSmall" : "court/iconsSmall/lv6s.bmp",
 			"iconLarge" : "court/iconsBig/lv6b.bmp",
@@ -39,30 +36,32 @@
 		"growth" : 2,
 		"hitPoints" : 100,
 		"level" : 6,
-		"upgrades":
-		[
+		"upgrades" : [
 			"culv6up"
 		],
-		"sound" :
-		{
-			"attack": "OGREATTK.wav",
-			"defend": "OGREDFND.wav",
-			"killed": "OGREKILL.wav",
-			"move": "OGREMOVE.wav",
-			"wince": "OGREWNCE.wav"
+		"sound" : {
+			"attack" : "OGREATTK.wav",
+			"defend" : "OGREDFND.wav",
+			"killed" : "OGREKILL.wav",
+			"move" : "OGREMOVE.wav",
+			"wince" : "OGREWNCE.wav"
 		},
 		"speed" : 5,
-		"abilities" :
-		{
-               "nonliving" : 
-			{
+		"abilities" : {
+			"nonliving" : {
 				"type" : "NON_LIVING"
 			},
-		"acidBreath" :
-			{"type": "SPELL_AFTER_ATTACK", "val": 30, "subtype": "acidBreathDamage"},
-"acidBreathV18" : {"type": "SPECIFIC_SPELL_POWER", "val": 10, "subtype": "acidBreathDamage"},
-			"reduceDefence" :
-			{
+			"acidBreath" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"val" : 30,
+				"subtype" : "acidBreathDamage"
+			},
+			"acidBreathV18" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"val" : 10,
+				"subtype" : "acidBreathDamage"
+			},
+			"reduceDefence" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.acidBreath",
 				"val" : 20
@@ -70,4 +69,3 @@
 		}
 	}
 }
-

@@ -1,40 +1,54 @@
 {
-	"masot" : 
-	{
+	"masot" : {
 		"class" : "sage",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Masot",
 			"biography" : "Masot strives for new knowledge, because only by learning something new can one develop intelligence.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Intelligence}\r\n\r\nReceives a 5% per level bonus to Intelligence skill.",
 				"tooltip" : "Secondary Skill Bonus: Intelligence",
 				"name" : "Intelligence"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/masot/spec-small.png",
 			"specialtyLarge" : "court/heroes/masot/spec-large.png",
 			"large" : "court/heroes/masot/portrait-large.png",
 			"small" : "court/heroes/masot/portrait-small.png"
 		},
-		"spellbook": [ "viewEarth" ],
-        "army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"spellbook" : [
+			"viewEarth"
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "intelligence", "level": "basic" }
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"secondary" : "intelligence"
-		}		
+		}
 	}
 }

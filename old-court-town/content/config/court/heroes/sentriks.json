@@ -1,41 +1,52 @@
 {
-	"sentriks" :
-	{
+	"sentriks" : {
 		"class" : "sculptor",
 		"female" : false,
 
-		
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Sentriks",
 			"biography" : "Sentriks was the first golem to gain sentience and fight for the golem cause, but was subsequently misunderstood by his fellow tribesmen and left Bracada in search of a better life..",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sculptures and Sculpture Guards}\r\n\r\nIncreases the Attack and Defence of any Sculptures or Sculpture Guards for each level attained after 6th level.",
 				"tooltip" : "Increases the Attack and Defence of any Sculptures or Sculpture Guards for each level attained after 6th level.",
 				"name" : "Sculptures"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/sentriks/spec-small.png",
 			"specialtyLarge" : "court/heroes/sentriks/spec-large.png",
 			"large" : "court/heroes/sentriks/portrait-large.png",
 			"small" : "court/heroes/sentriks/portrait-small.png"
 		},
-        "army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv2", "min" : 6, "max" : 11 },
-			{ "creature" : "culv3", "min" : 3, "max" : 5}
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv2",
+				"min" : 6,
+				"max" : 11
+			},
+			{
+				"creature" : "culv3",
+				"min" : 3,
+				"max" : 5
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "scouting", "level": "basic" },
-			{ "skill" : "armorer", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "culv6"
-		}		
+		}
 	}
 }

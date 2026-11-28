@@ -5,9 +5,19 @@
 				"templates" : {
 					"jungle" : {
 						"animation" : "jungle/objects/arena/jungleArena",
-						"visitableFrom" : ["---", "-+-", "+++"],
-						"mask" : ["VVV", "BBB", "BAB"],
-						"allowedTerrains" : ["jungle"]
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

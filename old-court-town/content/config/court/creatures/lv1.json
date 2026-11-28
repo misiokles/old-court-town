@@ -1,13 +1,10 @@
 {
-	"culv1":
-	{
-		"name" :
-		{
+	"culv1" : {
+		"name" : {
 			"plural" : "Mandrakes",
 			"singular" : "Mandrake"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 50,
 			"min" : 20
 		},
@@ -15,52 +12,51 @@
 		"aiValue" : 75,
 		"attack" : 4,
 		"hasDoubleWeek" : true,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 50
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 3,
 			"min" : 1
 		},
 		"defense" : 5,
 		"fightValue" : 70,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv1.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "court/map/creatures/lv1map.def",
 			"iconSmall" : "court/iconsSmall/lv1s.bmp",
 			"iconLarge" : "court/iconsBig/lv1b.bmp",
-			"timeBetweenFidgets" : 1,
-
-			},
+			"timeBetweenFidgets" : 1
+		},
 
 		"growth" : 15,
 		"hitPoints" : 6,
-        "level" : 1,
-		"upgrades":
-		[
+		"level" : 1,
+		"upgrades" : [
 			"culv1up"
 		],
-		"sound" :
-		{
-			"attack": "ITRGATTK.wav",
-			"defend": "ITRGDFND.wav",
-			"killed": "ITRGKILL.wav",
-			"move": "ITRGMOVE.wav",
-			"wince": "ITRGWNCE.wav"
+		"sound" : {
+			"attack" : "ITRGATTK.wav",
+			"defend" : "ITRGDFND.wav",
+			"killed" : "ITRGKILL.wav",
+			"move" : "ITRGMOVE.wav",
+			"wince" : "ITRGWNCE.wav"
 		},
 		"speed" : 4,
-		"abilities" :
-		{	
-           "spellPoison" : {
+		"abilities" : {
+			"spellPoison" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "poison",
 				"val" : 25,
-				"addInfo" : [1,1]
-			
+				"addInfo" : [
+					1,
+					1
+				]
 			}
 		}
 	}

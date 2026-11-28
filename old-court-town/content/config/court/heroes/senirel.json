@@ -1,39 +1,51 @@
 {
-	"senirel" : 
-	{
+	"senirel" : {
 		"class" : "sculptor",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Senirel",
-			"biography" : "It's hard to tell if she's a human or a plant, but the mandrakes listen to her every word and take their cues from her..", 
-			"specialty" :
-			{
+			"biography" : "It's hard to tell if she's a human or a plant, but the mandrakes listen to her every word and take their cues from her..",
+			"specialty" : {
 				"description" : "{Mandrakes and Mandragorum}\r\n\r\nIncreases Speed of any Mandrakes or Mandragorum by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Mandrakes",
 				"name" : "Mandrakes"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "court/heroes/senirel/spec-small.png",
 			"specialtyLarge" : "court/heroes/senirel/spec-large.png",
 			"large" : "court/heroes/senirel/portrait-large.png",
 			"small" : "court/heroes/senirel/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv1", "min" : 12, "max" : 25 },
-			{ "creature" : "culv1", "min" : 12, "max" : 25 }
+		"army" : [
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			},
+			{
+				"creature" : "culv1",
+				"min" : 12,
+				"max" : 25
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "armorer", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"creature" : "culv1"
-		}		
+		}
 	}
 }

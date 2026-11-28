@@ -5,9 +5,19 @@
 				"templates" : {
 					"junMarTow" : {
 						"animation" : "jungle/objects/marlettoTower/junMarTow",
-						"visitableFrom" : ["---", "-+-", "+++"],
-						"mask" : ["VVB", "VBB", "VBA"],
-						"allowedTerrains" : ["jungle"]
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVB",
+							"VBB",
+							"VBA"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

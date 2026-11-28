@@ -5,9 +5,19 @@
 				"templates" : {
 					"jungle" : {
 						"animation" : "jungle/objects/witchHut/jungleWitchHut",
-						"visitableFrom" : ["---", "-+-", "+++"],
-						"mask" : ["VVV", "VBV", "VAV"],
-						"allowedTerrains" : ["jungle"]
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
 					}
 				}
 			}

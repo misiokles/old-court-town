@@ -1,27 +1,20 @@
 {
-	"court" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"court" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
 					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -32,12 +25,10 @@
 					},
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,12 +39,10 @@
 					},
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -64,12 +53,10 @@
 					},
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -79,183 +66,188 @@
 						"gold" : 1000
 					},
 					"upgrades" : "mageGuild4"
-				},	
-				"tavern" :
-				{
+				},
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
 					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
 					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 10,
 						"ore" : 10
 					},
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					"requires" : [ "allOf",["tavern"] ],
+					"requires" : [
+						"allOf",
+						[
+							"tavern"
+						]
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					"requires" : ["castle"] ,
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"marketModes" : ["resource-resource", "resource-player"],
-					"cost" :
-					{
+					"marketModes" : [
+						"resource-resource",
+						"resource-player"
+					],
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"name" : "Resource Silo",
 					"description" : "The Resource Silo provides you with an additional +1 gems each day.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : ["marketplace"],
-					"produce": { "gems": 1 }
+					"requires" : [
+						"marketplace"
+					],
+					"produce" : {
+						"gems" : 1
+					}
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Heavy Crossbows.",
 					"name" : "Blacksmith",
 					"warMachine" : "ammoCart",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"special3" :
-				{
+				"special3" : {
 					"description" : "The Fountain of Youth increase spellpower of visiting hero by +1.",
 					"name" : "Fountain of Youth",
 					"cost" : {
 						"gold" : 1000
-						
 					},
 					"configuration" : {
 						"visitMode" : "hero",
 						"rewards" : [
 							{
 								"message" : "The Fountain of Youth teach you new ways to focus your magical powers (+1 spellpower)",
-								"primary" : { "spellpower" : 1 }
+								"primary" : {
+									"spellpower" : 1
+								}
 							}
 						]
 					},
-					"requires" : ["mageGuild1"]
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships."
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "For a nominal fee you can purchase artifacts from the Artifact Merchants.",
 					"name" : "Artifact Merchant",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					"marketModes" : ["resource-artifact", "artifact-resource"],
-					"requires" : [ "marketplace" ]
+					"marketModes" : [
+						"resource-artifact",
+						"artifact-resource"
+					],
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "The Magic Archive increases gives an additional spell in the mages guild.",
 					"name" : "Magic Archive",
 					"cost" : {
 						"gems" : 5,
 						"gold" : 1000
 					},
-					"requires" : [ "mageGuild1" ],
+					"requires" : [
+						"mageGuild1"
+					],
 					"type" : "library"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "The Ancient Tree increases weekly production of Geese by 4 per week.",
 					"name" : "Ancient Tree",
 					"cost" : {
@@ -263,22 +255,22 @@
 					},
 					"upgrades" : "dwellingLvl2"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "The Ancient Tree increases weekly production of Royal Geese by 4 per week.",
 					"name" : "Ancient Tree",
 					"cost" : {
 						"gold" : 1000
 					},
 					"upgrades" : "dwellingUpLvl2",
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"mode" : "auto"
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "The Fiery Palace brings 5000 gold to the kingdom's treasury daily, increases the growth of creatures in the castle by 50%, gives the hero the ability to fly, and increases the magical power of each hero by +10.",
-                    "name" : "Fiery Palace",
-                    "bonuses" : [
+					"name" : "Fiery Palace",
+					"bonuses" : [
 						{
 							"type" : "FLYING_MOVEMENT",
 							"val" : 0,
@@ -294,31 +286,47 @@
 					],
 					"mode" : "grail"
 				},
-				"extraTownHall":  { "requires" : [ "townHall" ], "mode" : "auto" },
-				"extraCityHall":  { "requires" : [ "cityHall" ], "mode" : "auto" },
-				"extraCapitol":   { "requires" : [ "capitol" ], "mode" : "auto" },
-				"dwellingLvl1" :
-				{
+				"extraTownHall" : {
+					"requires" : [
+						"townHall"
+					],
+					"mode" : "auto"
+				},
+				"extraCityHall" : {
+					"requires" : [
+						"cityHall"
+					],
+					"mode" : "auto"
+				},
+				"extraCapitol" : {
+					"requires" : [
+						"capitol"
+					],
+					"mode" : "auto"
+				},
+				"dwellingLvl1" : {
 					"description" : "The Botanical Garden allows to recruit Mandrakes.",
 					"name" : "Botanical Garden",
 					"cost" : {
 						"gold" : 500,
-						"ore" : 5,
+						"ore" : 5
 					},
-					"requires" : [ "fort" ]
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "The Tree allows to recruit Geese.",
 					"name" : "Tree",
 					"cost" : {
 						"gold" : 1000,
 						"wood" : 10
 					},
-					"requires" : [ "dwellingLvl1" ]
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "The Corral allows to recruit Pigs.",
 					"name" : "Corral",
 					"cost" : {
@@ -326,10 +334,17 @@
 						"wood" : 5,
 						"mercury" : 3
 					},
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "mageGuild1" ] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "The Palace allows to recruit Baronesses.",
 					"name" : "Palace",
 					"cost" : {
@@ -338,21 +353,32 @@
 						"wood" : 5,
 						"gems" : 4,
 						"sulfur" : 2
-						},
-					"requires" : [ "allOf", [ "dwellingLvl2" ], ["tavern"], [ "blacksmith" ] ]
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "The Nest allows to recruit Dodos.",
 					"name" : "Nest",
 					"cost" : {
 						"gold" : 3000,
 						"wood" : 15
 					},
-					"requires" : [ "dwellingLvl3" ]
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "The Workshop allows to recruit Sculptures.",
 					"name" : "Workshop",
 					"cost" : {
@@ -362,10 +388,17 @@
 						"sulfur" : 4,
 						"gems" : 2
 					},
-					"requires" : [ "allOf", [ "dwellingLvl4" ], ["mageGuild1"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "The Alchemical Factory allows to recruit Sculptures.",
 					"name" : "Alchemical Factory",
 					"cost" : {
@@ -374,10 +407,17 @@
 						"sulfur" : 5,
 						"crystal" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingLvl5" ], ["dwellingLvl6"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"dwellingLvl6"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "The Botanical Garden to recruit Ferocious Mandrakes.",
 					"name" : "Upg. Botanical Garden",
 					"cost" : {
@@ -387,8 +427,7 @@
 					},
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "The Tree allows to recruit Royal Geese",
 					"name" : "Upg. Tree",
 					"cost" : {
@@ -396,11 +435,12 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"requires" : [ "mageGuild1" ],
+					"requires" : [
+						"mageGuild1"
+					],
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "The Corral allows to recruit Fiery Pigs.",
 					"name" : "Upg. Corral",
 					"cost" : {
@@ -410,8 +450,7 @@
 					},
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "The Palace allows to recruit Countesses.",
 					"name" : "Upg. Palace",
 					"cost" : {
@@ -419,11 +458,12 @@
 						"ore" : 5,
 						"sulfur" : 5
 					},
-					"requires" : [ "dwellingUpLvl2" ],
+					"requires" : [
+						"dwellingUpLvl2"
+					],
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
+				"dwellingUpLvl5" : {
 					"description" : "The Nest allows to recruit Martial Dodos.",
 					"name" : "Upg. Nest",
 					"cost" : {
@@ -431,11 +471,18 @@
 						"ore" : 10,
 						"gems" : 5
 					},
-					"requires" : [ "allOf", [ "blacksmith" ], [ "dwellingUpLvl4"] ],
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingUpLvl4"
+						]
+					],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "The Workshop allows to recruit Sculpture Guards.",
 					"name" : "Upg. Workshop",
 					"cost" : {
@@ -443,11 +490,18 @@
 						"ore" : 10,
 						"mercury" : 10
 					},
-					"requires" : [ "allOf", [ "dwellingUpLvl3" ], ["cityHall"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl3"
+						],
+						[
+							"cityHall"
+						]
+					],
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "The Alchemical Factory allows to recruit Sculpture Guards.",
 					"name" : "Upg. Alchemical Factory",
 					"cost" : {
@@ -457,11 +511,21 @@
 						"sulfur" : 15,
 						"wood" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingUpLvl6" ], [ "dwellingUpLvl4" ], ["citadel"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl6"
+						],
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"citadel"
+						]
+					],
 					"upgrades" : "dwellingLvl7"
 				},
-				"dwellingUp2Lvl7" :
-				{
+				"dwellingUp2Lvl7" : {
 					"description" : "The Alchemical Factory allows to recruit Sculpture Guards.",
 					"name" : "Upg. Alchemical Factory",
 					"cost" : {
@@ -471,7 +535,18 @@
 						"sulfur" : 15,
 						"wood" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingUpLvl6" ], [ "dwellingUpLvl4" ], ["castle"] ],
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl6"
+						],
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"castle"
+						]
+					],
 					"upgrades" : "dwellingUpLvl7"
 				}
 			}

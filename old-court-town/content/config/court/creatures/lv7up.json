@@ -1,51 +1,42 @@
 {
-	"culv7up":
-	{
-		"advMapAmount" :
-		{
-			 "max" : 8,
-			 "min" : 3
+	"culv7up" : {
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
-		"name" :
-		{
+		"name" : {
 			"plural" : "Steel Walkers",
 			"singular" : "Steel Walker"
 		},
-		"faction": "court",
+		"faction" : "court",
 		"aiValue" : 8076,
 		"fightValue" : 5830,
 		"attack" : 21,
 		"defense" : 19,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 2500,
-            "gems" : 2
+			"gems" : 2
 		},
-		"damage" :
-		{
-			 "max" : 50,
-			 "min" : 25
+		"damage" : {
+			"max" : 50,
+			"min" : 25
 		},
 		"speed" : 10,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "court/battle/creatures/lv7up.def",
 			"map" : "court/map/creatures/lv7upmap.def",
 			"iconSmall" : "court/iconsSmall/lv7ups.bmp",
 			"iconLarge" : "court/iconsBig/lv7upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.30,
+			"animationTime" : {
+				"walk" : 1.3,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "Phalf",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -53,47 +44,52 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
+		},
 		"hitPoints" : 180,
 		"doubleWide" : true,
-		"upgrades":
-		[
+		"upgrades" : [
 			"culv7up2"
-		],				
+		],
 		"growth" : 1,
 		"level" : 7,
-		"shots" : 12,		
-		"sound" :
-		{
-			"attack": "CYCLATTK.wav",
-			"defend": "CYCLDFND.wav",
-			"killed": "CYCLKILL.wav",
-			"move": "CYCLMOVE.wav",
-			"shoot": "CYCLSHOT.wav",
-			"wince": "CYCLWNCE.wav"
+		"shots" : 12,
+		"sound" : {
+			"attack" : "CYCLATTK.wav",
+			"defend" : "CYCLDFND.wav",
+			"killed" : "CYCLKILL.wav",
+			"move" : "CYCLMOVE.wav",
+			"shoot" : "CYCLSHOT.wav",
+			"wince" : "CYCLWNCE.wav"
 		},
-		"abilities": 
-		{
-			"shooter" :
-			{
+		"abilities" : {
+			"shooter" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			},
-			"noWallPenalty" :
-			{
+			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY"
 			},
-			"nonliving" : 
-			{
+			"nonliving" : {
 				"type" : "NON_LIVING"
 			},
-			"deathStrike" :
-			{
+			"deathStrike" : {
 				"type" : "DOUBLE_DAMAGE_CHANCE",
 				"val" : 20
 			}
