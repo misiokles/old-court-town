@@ -17,7 +17,9 @@
 		],
 		"tiles" : "jungle/terrain/jungle",
 		"type" : [],
-		"allowedLayers" : [ "surface" ],
+		"allowedLayers" : [
+			"surface"
+		],
 		"grailRumor" : "in the jungle",
 		"shortIdentifier" : "ju",
 		"terrainViewPatterns" : "grass",

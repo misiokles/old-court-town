@@ -1,7 +1,15 @@
 {
-	"compatibility" : { "min" : "1.8.0" },
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
 	"changelog" : {
-		"0.9" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy spell specialties.", "Updated native terrain configuration.", "Corrected adventure map object masks."],
+		"0.9" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Updated legacy spell specialties.",
+			"Updated native terrain configuration.",
+			"Corrected adventure map object masks."
+		],
 		"0.8" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MIN -> AT_MOST.",
 			"Migrated Fire Shield to COMBAT_EVENT_TRIGGER definitions.",

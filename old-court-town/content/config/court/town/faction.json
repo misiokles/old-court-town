@@ -7,9 +7,13 @@
 		},
 		"name" : "Court",
 		"boat" : "boatCastle",
-		"nativeTerrain" : [ "grass" ],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"town" : {
-			"musicTheme" : [ "music/court/theme" ],
+			"musicTheme" : [
+				"music/court/theme"
+			],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
