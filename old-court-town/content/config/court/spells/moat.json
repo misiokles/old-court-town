@@ -48,7 +48,6 @@
 		"levels" : {
 			"base" : {
 				"description" : "",
-				"aiValue" : 0,
 				"power" : 0,
 				"cost" : 0,
 				"targetModifier" : {

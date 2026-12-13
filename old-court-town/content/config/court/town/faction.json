@@ -6,9 +6,10 @@
 			"130px" : "court/creature-bg-130px"
 		},
 		"name" : "Court",
-		"nativeTerrain" : "grass",
+		"boat" : "boatCastle",
+		"nativeTerrain" : [ "grass" ],
 		"town" : {
-			"musicTheme" : "music/court/theme",
+			"musicTheme" : [ "music/court/theme" ],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
@@ -136,7 +137,6 @@
 			],
 			"mageGuild" : 5,
 			"primaryResource" : "gems",
-			"warMachine" : "ammoCart",
 			"buildingsIcons" : "court/town-hall.def",
 			"icons" : {
 				"village" : {

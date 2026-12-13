@@ -6,7 +6,7 @@
 			"name" : "皮诺尔",
 			"biography" : "人们对皮诺尔知之甚少。",
 			"specialty" : {
-				"description" : "使用丧心病狂魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
+				"description" : "施放丧心病狂时至少具有高级魔法效果。",
 				"tooltip" : "魔法增强：丧心病狂",
 				"name" : "丧心病狂"
 			}
@@ -53,9 +53,10 @@
 		"specialty" : {
 			"bonuses" : {
 				"berserk" : {
-					"type" : "SPECIAL_PECULIAR_ENCHANT",
-					"subtype" : "spell.berserk", //not sure how it will work, anyway
-					"addInfo" : 0 //normal, like most of hereos
+					"type" : "SPELL",
+					"subtype" : "spell.berserk",
+					"val" : 2,
+					"valueType" : "AT_LEAST"
 				}
 			}
 		}

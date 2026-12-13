@@ -50,7 +50,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"stoneSkin" : {
-					"addInfo" : 0,
+					"addInfo" : [],
 					"subtype" : "spell.stoneSkin",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}

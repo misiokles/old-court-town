@@ -31,8 +31,8 @@
 					"default" : {
 						"animation" : "court/map/dwellings/dwelling-2.def",
 						"mask" : [
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				},
@@ -50,8 +50,8 @@
 						"animation" : "court/map/dwellings/dwelling-3.def",
 						"mask" : [
 							"VVV",
-							"VBB",
-							"ABB"
+							"VBV",
+							"ABV"
 						]
 					}
 				},
@@ -69,8 +69,8 @@
 						"animation" : "court/map/dwellings/dwelling-4.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				},
@@ -149,7 +149,7 @@
 						"mask" : [
 							"VVV",
 							"VBV",
-							"BAB"
+							"VAB"
 						]
 					}
 				},

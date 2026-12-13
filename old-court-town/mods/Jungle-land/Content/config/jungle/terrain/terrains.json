@@ -16,9 +16,9 @@
 			"Swamp.mp3"
 		],
 		"tiles" : "jungle/terrain/jungle",
-		"type" : [
-			"SURFACE"
-		],
+		"type" : [],
+		"allowedLayers" : [ "surface" ],
+		"grailRumor" : "in the jungle",
 		"shortIdentifier" : "ju",
 		"terrainViewPatterns" : "grass",
 		"river" : "waterRiver",

@@ -1,5 +1,6 @@
 {
 	"cuThane" : {
+		"cost" : {},
 		"name" : {
 			"plural" : "Thanes",
 			"singular" : "Thane"
